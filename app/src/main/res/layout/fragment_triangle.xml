@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Обчислення площі трикутника"
+        android:textSize="@dimen/section_title_size"
+        android:textStyle="bold"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:textColor="@color/text_color"/>
+
+    <EditText
+        android:id="@+id/etlen1"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:background="@drawable/bg_input"
+        android:hint="Введіть сторону 1"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="@dimen/input_padding" />
+
+    <EditText
+        android:id="@+id/etlen2"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:background="@drawable/bg_input"
+        android:hint="Введіть сторону 2"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="@dimen/input_padding" />
+
+    <EditText
+        android:id="@+id/etlen3"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:background="@drawable/bg_input"
+        android:hint="Введіть сторону 3"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="@dimen/input_padding" />
+
+    <Button
+        android:id="@+id/btnCalculateTriangle"
+        style="@style/TriangleButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/action_button_height"
+        android:text="Обчислити"
+        android:textSize="@dimen/result_text_size"/>
+
+    <TextView
+        android:id="@+id/tvResultTriangle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_large"
+        android:text="Площа трикутника:"
+        android:textSize="@dimen/result_text_size"
+        android:textStyle="bold"
+        android:textColor="@color/text_color"/>
+
+</LinearLayout>

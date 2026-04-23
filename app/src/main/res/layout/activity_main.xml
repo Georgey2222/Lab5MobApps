@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/screen_padding"
+        android:paddingRight="@dimen/screen_padding"
+        android:paddingBottom="@dimen/screen_padding"
+        android:paddingTop="@dimen/top_padding">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Калькулятор площі фігур"
+            android:textAlignment="center"
+            android:textSize="@dimen/title_text_size"
+            android:textStyle="bold"
+            android:textColor="@color/text_color"
+            android:layout_marginBottom="@dimen/space_large" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/space_large">
+
+            <Button
+                android:id="@+id/btnCircle"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/top_button_height"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/space_small"
+                android:text="Коло"
+                android:textSize="@dimen/button_text_size"
+                android:padding="@dimen/button_padding"/>
+
+            <Button
+                android:id="@+id/btnSquare"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/top_button_height"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="@dimen/space_small"
+                android:text="Квадрат"
+                android:textSize="@dimen/button_text_size"
+                android:padding="@dimen/button_padding" />
+
+            <Button
+                android:id="@+id/btnTriangle"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/top_button_height"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/space_small"
+                android:text="Трикутник"
+                android:textSize="@dimen/button_text_size"
+                android:padding="@dimen/button_padding"/>
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/fragmentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+</FrameLayout>
